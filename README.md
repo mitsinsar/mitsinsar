@@ -7,9 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mitsinsar/cdb"><img src="assets/cart-cdb.svg?v=2" alt="CDB: adb for Compose Desktop apps. Open repo." width="24%"></a>
-  <a href="https://github.com/mitsinsar/dovetail"><img src="assets/cart-dovetail.svg?v=2" alt="DOVETAIL: splits big 3D models into printable parts. Open repo." width="24%"></a>
-  <a href="https://github.com/mitsinsar/forge"><img src="assets/cart-forge.svg?v=2" alt="FORGE: text to rigged, animated game assets. Open repo." width="24%"></a>
+  <a href="https://github.com/mitsinsar/agine"><img src="assets/cart-agine.svg?v=2" alt="AGINE: low-poly 3D models from one sentence. Open repo." width="23%"></a>
+  <a href="https://github.com/mitsinsar/cdb"><img src="assets/cart-cdb.svg?v=2" alt="CDB: adb for Compose Desktop apps. Open repo." width="23%"></a>
+  <a href="https://github.com/mitsinsar/dovetail"><img src="assets/cart-dovetail.svg?v=2" alt="DOVETAIL: splits big 3D models into printable parts. Open repo." width="23%"></a>
+  <a href="https://github.com/mitsinsar/forge"><img src="assets/cart-forge.svg?v=2" alt="FORGE: text to rigged, animated game assets. Open repo." width="23%"></a>
 </p>
 
 <!-- Cartridges without a public repo. Move them into the row above to show them.
